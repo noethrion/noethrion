@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noethrion.com/sitemap.xml

@@ -1,0 +1,23 @@
+# Noethrion
+
+> Noethrion is an open standard for verifiable energy claims. A small hardware module at the meter signs every kilowatt-hour where it is measured, so anyone can independently verify where energy came from and how much was used. 1 NOET = 1 verified kWh. The protocol is published as an IETF Internet-Draft and administered by a non-profit foundation as an open standard.
+
+## Key facts
+- What: hardware-attested energy data (secure element at the meter signs each reading)
+- Who it is for: energy producers, grid operators, AI and compute infrastructure, industry, EV charging, households with solar
+- Opening use case: independent, opt-in attestation that compute workloads run on green energy
+- Standard: IETF Internet-Draft draft-chursin-rats-energy-attestation
+- License: open source (MIT)
+
+## Docs
+- [Home](https://noethrion.com/): overview of the standard
+- [Whitepaper](https://noethrion.com/whitepaper): design, token model, verification
+- [Constitution](https://noethrion.com/constitution): governance of the foundation and the standard
+- [Proof](https://noethrion.com/proof/): how a single signed reading is verified
+- [Network](https://noethrion.com/network/): in-browser verifier demo
+- [Internet-Draft](https://datatracker.ietf.org/doc/draft-chursin-rats-energy-attestation/)
+- [Source code](https://github.com/noethrion/noethrion)
+
+## Contact
+- team@noethrion.com
+- security@noethrion.com (security reports)
